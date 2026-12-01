@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,brier
+baseline,0.5,0.125,0.116
+logistic_regression,0.616,0.187,0.108
+random_forest,0.532,0.153,0.115

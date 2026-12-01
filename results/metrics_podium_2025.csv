@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,brier,top3_hit_rate
+baseline,0.898,0.718,0.077,0.764
+logistic_regression,0.921,0.767,0.062,0.75
+random_forest,0.95,0.805,0.059,0.75
